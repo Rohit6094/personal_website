@@ -1284,8 +1284,11 @@ button:focus,
 a:focus,
 input:focus,
 textarea:focus {
-    outline: 2px solid #9333ea;
-    outline-offset: 2px;
+     outline: none; /* Remove the default outline */
+  text-decoration: underline; /* Add an underline */
+  text-decoration-color: #9333ea; /* Set underline color */
+  text-decoration-thickness: 2px; /* Set underline thickness */
+  text-underline-offset: 2px; /* Offset the underline from the text */
 }
 
 /* Print Styles */

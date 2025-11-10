@@ -321,20 +321,3 @@ window.addEventListener('scroll', handleScroll);
 // Console message for developers
 console.log('%c👋 Hello Developer!', 'font-size: 20px; font-weight: bold; color: #9333ea;');
 console.log('%cInterested in how this was built? Feel free to reach out!', 'font-size: 14px; color: #4b5563;');
-
-// Add custom cursor effect (optional - can be commented out)
-/*
-const cursor = document.createElement('div');
-cursor.className = 'custom-cursor';
-document.body.appendChild(cursor);
-
-document.addEventListener('mousemove', (e) => {
-    cursor.style.left = e.clientX + 'px';
-    cursor.style.top = e.clientY + 'px';
-});
-
-document.querySelectorAll('a, button').forEach(el => {
-    el.addEventListener('mouseenter', () => cursor.classList.add('active'));
-    el.addEventListener('mouseleave', () => cursor.classList.remove('active'));
-});
-*/
